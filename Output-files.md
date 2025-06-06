@@ -65,7 +65,7 @@ results/{prefix}/prokka/{barcode}/{barcode}_medaka.gff
 
 ---
 
-## 5. Other ky outputs (mlst and skani)
+## 5. Other key outputs (mlst and skani)
 
 - **MLST Results:**  
   ```
